@@ -1,6 +1,6 @@
 # The Last Guest
 
-A scary but funny murder mystery for 4 to 8 friends, by goobygoofs games. For Windows. This is an early alpha.
+A scary but funny murder mystery for 4 to 8 friends, by goobygoofs games. For Windows. This is a beta.
 
 ![Granny and a frozen fish](cover.png)
 
